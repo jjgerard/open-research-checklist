@@ -13,10 +13,6 @@ It is an interactive version of *From Closed to Open: Practices and Guidelines f
 
 `template-filler/` fills the paper and conference-abstract Word templates from an OSF registration. It writes nothing itself: it copies the registration's own wording into the template bullets and leaves highlighted prompts where details are missing. Runs entirely in the browser. See `template-filler/README.md`; serve with `node template-filler/serve.js` or GitHub Pages (`/template-filler/`).
 
-## Guided adventure
-
-`index.html` is a choose-your-own-adventure route through the same checklist. Readers pick a discipline, career stage and project scope, then move through Plan, Ethics & governance, Conduct, Publish, Share and Teach chapters. Fork questions add or remove steps, and each step has discipline and career-stage tips plus resource links. See `PLAN.md` for the design. The linked sites blocked automated access while this was built, so **all links need a manual click-through before publishing**.
-
 ## Grant application adventure
 
 `grants.html` is a second choose-your-own-adventure, for putting together a research grant application. **It is no longer linked from the site navigation** (the file is kept).
