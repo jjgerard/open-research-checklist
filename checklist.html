@@ -258,7 +258,7 @@ footer p{margin:0}
     <h3>References</h3>
     <ul class="refs">
       <li>CONUL. (n.d.). <em>Navigating open research: A guide for early career researchers</em>. Zenodo. <a href="https://zenodo.org/records/17021307">https://zenodo.org/records/17021307</a></li>
-      <li>Hanna, L., Evans, E., Bond, R., Butter, S., Cahoon, A., Casey, F., McChesney, I., &amp; Shukla, P. (2026). <em>From closed to open: Practices and guidelines for open research at Ulster University</em>. Ulster University. <a href="https://pure.ulster.ac.uk/en/publications/from-closed-to-open-research-a-practical-checklist/">https://pure.ulster.ac.uk/en/publications/from-closed-to-open-research-a-practical-checklist/</a></li>
+      <li>Hanna, L., Evans, E., Bond, RR., Butter, S., Cahoon, A., Casey, F., McChesney, I., &amp; Shukla, P. (2026, November 11). <em>From closed to open research: A practical checklist</em>. Ulster University. Advance online publication. <a href="https://doi.org/10.21251/4a763215-d3e4-4b44-898a-ffb2f9367ff1">https://doi.org/10.21251/4a763215-d3e4-4b44-898a-ffb2f9367ff1</a></li>
       <li>University of Surrey. (2023). <em>Open research checklist</em> (Version 2.0) [PDF]. <a href="https://www.surrey.ac.uk/sites/default/files/2023-10/open-research-checklist.pdf">https://www.surrey.ac.uk/sites/default/files/2023-10/open-research-checklist.pdf</a></li>
     </ul>
     <p>The guide and its checklist are combined into one page here. Each action has been given a short title, a one-line reason, an effort estimate and an "applies if" tag. <strong>These labels are draft tagging for illustration only</strong>; the workstream would need to confirm which items are genuinely required by policy or funders.</p>
@@ -547,7 +547,7 @@ async function buildPdf(opts){
   }
   if(y<120) newPage(false);
   text("About this checklist",M,y,FB,11,NAVY); y-=14;
-  wrap("Adapted from Hanna, L., Evans, E., Bond, R., Butter, S., Cahoon, A., Casey, F., McChesney, I., & Shukla, P. (2026). From closed to open: Practices and guidelines for open research at Ulster University. Ulster University. https://pure.ulster.ac.uk/en/publications/from-closed-to-open-research-a-practical-checklist/ (CC BY 4.0). Inspired by University of Surrey (2023), Open research checklist (Version 2.0), and CONUL (n.d.), Navigating open research. This is an unofficial format prototype: the labels, effort estimates and \"if:\" tags are draft illustrations that the Open & Responsible Research Workstream would need to confirm.",F,8.5,CW).forEach(l=>{text(l,M,y,F,8.5,MUTED);y-=11;});
+  wrap("Adapted from Hanna, L., Evans, E., Bond, RR., Butter, S., Cahoon, A., Casey, F., McChesney, I., & Shukla, P. (2026, November 11). From closed to open research: A practical checklist. Ulster University. Advance online publication. https://doi.org/10.21251/4a763215-d3e4-4b44-898a-ffb2f9367ff1 (CC BY 4.0). Inspired by University of Surrey (2023), Open research checklist (Version 2.0), and CONUL (n.d.), Navigating open research. This is an unofficial format prototype: the labels, effort estimates and \"if:\" tags are draft illustrations that the Open & Responsible Research Workstream would need to confirm.",F,8.5,CW).forEach(l=>{text(l,M,y,F,8.5,MUTED);y-=11;});
   footer();
   return await doc.save();
 }
