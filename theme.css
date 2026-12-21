@@ -77,6 +77,8 @@ dialog#impdlg::backdrop{background:rgba(8,14,30,.55);-webkit-backdrop-filter:blu
 .warnbox,.dis{border-radius:var(--r-sm);background:var(--warn-soft);border:1px solid color-mix(in srgb,var(--warn) 30%,transparent)}
 .res a,.links a{text-decoration-color:color-mix(in srgb,var(--accent-ink) 40%,transparent)}
 footer{border-top-color:var(--line)}
+.refs{list-style:none;padding:0;margin:.4rem 0;font-size:.92em}
+.refs li{padding-left:2em;text-indent:-2em;margin:.35rem 0;overflow-wrap:anywhere}
 
 /* ---------- Top bar and page head ---------- */
 .band{position:sticky;top:0;z-index:60;padding:0 16px;height:64px;display:flex;align-items:center;color:var(--band-ink);background:var(--band);border-bottom:0}

@@ -48,7 +48,7 @@ All four pages share `theme.css`, loaded after each page's own styles. The look 
 
 ## Credits
 
-Content: Hanna, L., Evans, E., Bond, R., Butter, S., Cahoon, A., Casey, F., McChesney, I. and Shukla, P. (2026) *From Closed to Open: Practices and Guidelines for Open Research at Ulster*. Ulster University. Licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Content adapted from: Hanna, L., Evans, E., Bond, R., Butter, S., Cahoon, A., Casey, F., McChesney, I., & Shukla, P. (2026). *From closed to open: Practices and guidelines for open research at Ulster University*. Ulster University. https://pure.ulster.ac.uk/en/publications/from-closed-to-open-research-a-practical-checklist/ Licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 The Expected / Recommended / Going further labels, effort estimates and "applies if" tags are draft tagging for illustration. They have not been confirmed by the Open & Responsible Research Workstream.
 
