@@ -77,7 +77,7 @@ function buildForm() {
     for (const f of fields) {
       const ta = el('textarea', { id: 'f-' + f.id, rows: 1, 'aria-describedby': 'p-' + f.id });
       const used = el('span', { class: 'used' });
-      const chip = el('span', { class: 'chip' }), src = el('span', { class: 'src' });
+      const chip = el('span', { class: 'tag' }), src = el('span', { class: 'src' });
       const root = el('div', { class: 'field', 'data-id': f.id },
         el('label', { for: 'f-' + f.id }, f.label, used), el('p', { class: 'prompt', id: 'p-' + f.id }, f.prompt), ta, el('div', {}, chip, src));
       ta.addEventListener('input', () => { setEdit(f.id, ta.value); fit(ta); refresh(f.id); });
@@ -101,7 +101,7 @@ function refresh(id) {
   const r = rows[id]; if (!r) return;
   const v = value(id), has = !!v.value.trim();
   r.root.classList.toggle('needed', !has);
-  r.chip.className = 'chip ' + (!has ? 'need' : v.edited ? 'edit' : v.conf === 'check' ? 'check' : 'reg');
+  r.chip.className = 'tag ' + (!has ? 'need' : v.edited ? 'edit' : v.conf === 'check' ? 'check' : 'reg');
   r.chip.textContent = !has ? 'Needed' : v.edited ? (state.derived[id] ? 'Edited by you' : 'Added by you') : v.conf === 'check' ? 'Check this' : 'From registration';
   r.src.textContent = has && !v.edited && v.source ? (v.conf === 'check' ? 'matched from ' : '') + v.source : '';
   updateCounts();
