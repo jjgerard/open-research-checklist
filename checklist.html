@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="An interactive, filterable version of the From Closed to Open open research guide.">
-<title>From Closed to Open</title>
+<title>Open research checklist</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
 /* Layout: a working tool. Stage track across the top, filters, then a checklist column with a progress rail beside it (stacks on phones). */
@@ -185,7 +185,7 @@ footer p{margin:0}
     <p class="eyebrow">Research toolkit · Open research checklist</p>
     <div class="brandline">
       <svg width="34" height="44" viewBox="0 0 34 44" aria-hidden="true"><path d="M9 20V12a8 8 0 0 1 16 0v1" fill="none" stroke="var(--band-ink)" stroke-width="4" stroke-linecap="round"/><circle cx="17" cy="30" r="12" fill="none" stroke="var(--band-ink)" stroke-width="4"/><circle cx="17" cy="30" r="3.5" fill="var(--band-ink)"/></svg>
-      <h1>From Closed to Open</h1>
+      <h1>Open research checklist</h1>
     </div>
     <p class="lede"><strong>As open as possible, as closed as necessary.</strong> Pick where you are in your project and what it involves. You'll see the open research actions that apply to you, what's expected versus optional, and who can help. Mark each action as you go; your answers stay in this browser.</p>
   </header>
@@ -474,7 +474,7 @@ async function buildPdf(opts){
   const NAVY=hex("#10203f"), BLUE=hex("#0072ce"), MUTED=hex("#56627a"), LINE=hex("#d9dfe8"), PALE=hex("#b8c4dc"), WHITE=rgb(1,1,1);
   const LVC={exp:NAVY, rec:hex("#2f7a4f"), go:hex("#6b4fa3")};
   const doc = await PDFDocument.create();
-  doc.setTitle("From Closed to Open: Open Research Checklist");
+  doc.setTitle("Open research checklist");
   doc.setSubject("Fillable open research checklist (unofficial prototype)");
   const F = await doc.embedFont(StandardFonts.Helvetica), FB = await doc.embedFont(StandardFonts.HelveticaBold), FI = await doc.embedFont(StandardFonts.HelveticaOblique);
   const form = doc.getForm();
@@ -490,7 +490,7 @@ async function buildPdf(opts){
     page=doc.addPage([W,H]); pageNo++;
     const h=first?150:40;
     page.drawRectangle({x:0,y:H-h,width:W,height:h,color:NAVY});
-    text("From Closed to Open",M,H-26,FB,first?11:11,first?PALE:WHITE);
+    text("Open research checklist",M,H-26,FB,first?11:11,first?PALE:WHITE);
     if(!first){right("Open research checklist",W-M,H-26,F,10,PALE);y=H-h-22;return;}
     text("Open research checklist",M,H-80,FB,28,WHITE);
     text("As open as possible, as closed as necessary  ·  open research guide",M,H-102,F,11,PALE);
