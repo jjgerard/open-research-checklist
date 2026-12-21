@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="What the Research Toolkit is, how each tool works, how your data is handled, and the sources it builds on.">
+<title>About · Research Toolkit</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="theme.css?v=3">
+</head>
+<body>
+<div class="masthead">
+  <div class="mh-top">
+    <a class="brand" href="index.html"><span class="brand-mark">RT</span><span class="brand-name">Research <b>Toolkit</b></span></a>
+    <nav class="sitenav" aria-label="Site"><a href="template-filler/index.html">Templates</a><a href="gantt.html">Gantt chart</a><a href="checklist.html">Open research checklist</a><a href="about.html" aria-current="page">About</a></nav>
+  </div>
+  <header class="pg">
+    <p class="eyebrow">Research toolkit &middot; About</p>
+    <h1>About</h1>
+    <p class="lede"><strong>A small set of free tools that take the admin out of research projects.</strong> Each one runs entirely in your browser.</p>
+  </header>
+</div>
+<main class="wrap page prose">
+  <section>
+    <h2>The tools</h2>
+    <dl class="defs">
+      <dt><a href="template-filler/index.html">Templates</a></dt>
+      <dd>Paper and conference abstract Word templates. Add an OSF preregistration (PDF or pasted text) and the site copies the registration&rsquo;s wording into the matching template bullets. It writes nothing itself: anything it cannot find is left as a highlighted prompt, and you can type answers into the form. It reads the registration by its headings, with fixed rules rather than AI, so check every filled detail.</dd>
+      <dt><a href="gantt.html">Gantt chart maker</a></dt>
+      <dd>A project timeline built from data rather than coloured cells. Activities can be dragged, resized and linked to start after one another. Exports to Excel, a table for Word, PDF, or a file you can reload later.</dd>
+      <dt><a href="checklist.html">Open research checklist</a></dt>
+      <dd>An interactive version of a published open research guide. Filter by stage and project type, mark each action, and download a PDF form or copy the list as text.</dd>
+    </dl>
+  </section>
+  <section>
+    <h2>Your data</h2>
+    <p>There are no accounts, and nothing you enter or add is uploaded. Registrations are read in your browser; charts, checklist progress and template answers are saved in your browser&rsquo;s own storage. Scripts and fonts are served from this site, not from third parties.</p>
+  </section>
+  <section>
+    <h2>Limits</h2>
+    <ul>
+      <li>This is an unofficial prototype. The checklist&rsquo;s &ldquo;expected&rdquo;, &ldquo;recommended&rdquo; and effort labels are draft tagging for illustration, not policy.</li>
+      <li>Scanned (image-only) PDFs cannot be read; paste the registration text instead.</li>
+      <li>Always check filled templates against your registration before use.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Sources and credits</h2>
+    <p>The open research checklist is adapted from Hanna et al. (2026), licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, which was inspired by University of Surrey (2023) and CONUL (n.d.). Registrations follow the <a href="https://osf.io/">Open Science Framework</a> preregistration layout.</p>
+    <p>Built with <a href="https://github.com/unjs/unpdf">unpdf</a> (MIT) and <a href="https://github.com/mozilla/pdf.js">PDF.js</a> (Apache-2.0) for reading PDFs, <a href="https://pdf-lib.js.org/">pdf-lib</a> (MIT) for the checklist PDF, and Plus Jakarta Sans (SIL Open Font License), all hosted on this site.</p>
+    <h3>References</h3>
+    <ul class="refs">
+      <li>CONUL. (n.d.). <em>Navigating open research: A guide for early career researchers</em>. Zenodo. <a href="https://zenodo.org/records/17021307">https://zenodo.org/records/17021307</a></li>
+      <li>Hanna, L., Evans, E., Bond, RR., Butter, S., Cahoon, A., Casey, F., McChesney, I., &amp; Shukla, P. (2026, November 11). <em>From closed to open research: A practical checklist</em>. Ulster University. Advance online publication. <a href="https://doi.org/10.21251/4a763215-d3e4-4b44-898a-ffb2f9367ff1">https://doi.org/10.21251/4a763215-d3e4-4b44-898a-ffb2f9367ff1</a></li>
+      <li>University of Surrey. (2023). <em>Open research checklist</em> (Version 2.0) [PDF]. <a href="https://www.surrey.ac.uk/sites/default/files/2023-10/open-research-checklist.pdf">https://www.surrey.ac.uk/sites/default/files/2023-10/open-research-checklist.pdf</a></li>
+    </ul>
+    <p>Source code: <a href="https://github.com/jjgerard/open-research-checklist">github.com/jjgerard/open-research-checklist</a>.</p>
+  </section>
+</main>
+<script src="nav.js?v=3"></script>
+</body>
+</html>

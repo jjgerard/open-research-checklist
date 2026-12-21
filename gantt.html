@@ -293,12 +293,12 @@ dialog#impdlg::backdrop{background:rgba(10,20,40,.55)}
 .dupe{color:var(--warn)}
 #impdlg h3{font-size:16px;margin:12px 0 2px}
 </style>
-<link rel="stylesheet" href="theme.css?v=2">
+<link rel="stylesheet" href="theme.css?v=3">
 </head>
 <body>
 <div class="band"><div class="wrap wide">
-  <a class="brand" href="template-filler/index.html"><span class="brand-mark">RT</span><span class="brand-name">Research <b>Toolkit</b></span></a>
-  <nav class="sitenav" aria-label="Site"><a href="template-filler/index.html">Templates</a><a href="gantt.html" aria-current="page">Gantt chart</a><a href="checklist.html">Open research checklist</a><button type="button" id="newbtn">New chart</button></nav>
+  <a class="brand" href="index.html"><span class="brand-mark">RT</span><span class="brand-name">Research <b>Toolkit</b></span></a>
+    <nav class="sitenav" aria-label="Site"><a href="template-filler/index.html">Templates</a><a href="gantt.html" aria-current="page">Gantt chart</a><a href="checklist.html">Open research checklist</a><a href="about.html">About</a><button type="button" id="newbtn">New chart</button></nav>
 </div></div>
 
 <main class="wrap wide">
@@ -1167,5 +1167,5 @@ function openImport(){
 LIB=loadLib();P=LIB.charts.find(c=>c.id===LIB.cur).p;render();
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>render());
 </script>
-<script src="nav.js?v=2"></script>
+<script src="nav.js?v=3"></script>
 </body></html>

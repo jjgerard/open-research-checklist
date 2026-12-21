@@ -9,6 +9,10 @@ It is an interactive version of *From Closed to Open: Practices and Guidelines f
 - mark each action as Yes: addressed, No: yet to be considered, Work in progress, or Not applicable (saved in their own browser)
 - copy their checklist as text, or download a tailored, fillable PDF form with a status drop-down per action
 
+## Landing and About pages
+
+`index.html` is the landing page (three tool cards) and `about.html` describes the tools, data handling, limits and references. Both use `theme.css`; the nav lists Templates, Gantt chart, Open research checklist and About. `vendor/pdf-lib.min.js` (pdf-lib 1.17.1, MIT) is hosted locally so the checklist PDF needs no third-party request.
+
 ## Template filler
 
 `template-filler/` fills the paper and conference-abstract Word templates from an OSF registration. It writes nothing itself: it copies the registration's own wording into the template bullets and leaves highlighted prompts where details are missing. Runs entirely in the browser. See `template-filler/README.md`; serve with `node template-filler/serve.js` or GitHub Pages (`/template-filler/`).

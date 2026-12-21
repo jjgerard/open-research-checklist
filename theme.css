@@ -187,3 +187,21 @@ details.ms>summary{border:1px solid var(--line)!important;border-bottom:1px soli
   .has-navtoggle .sitenav button{margin:6px 0 0;text-align:center;padding:11px 14px}
 }
 @media print{.navtoggle{display:none!important}}
+
+/* Landing and About pages */
+.page,.masthead header.pg{max-width:1120px;margin-inline:auto}.page{padding-bottom:48px}
+.page a:not(.tool){color:var(--accent-ink)}.page h2,.page h3{color:var(--ink)}
+.tools{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin:8px 0 28px}
+.tool{display:flex;flex-direction:column;gap:8px;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);color:var(--ink);text-decoration:none;transition:border-color .15s,transform .15s}
+.tool:hover{border-color:var(--accent);transform:translateY(-2px)}
+.tool:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tool-k{font:700 11px/1 var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink)}
+.tool h2{margin:0;font-size:20px;letter-spacing:-.02em}
+.tool p{margin:0;color:var(--muted);line-height:1.55;flex:1}
+.tool-go{font-weight:700;color:var(--accent-ink)}.tool-go::after{content:" \2192"}
+.note{padding:20px 22px;background:var(--accent-soft);border-radius:var(--r);max-width:76ch}
+.note h2{margin:0 0 6px;font-size:18px}.note p{margin:0;line-height:1.55}
+.prose{max-width:76ch}
+.prose section{margin:0 0 28px}.prose h2{font-size:22px;letter-spacing:-.02em;margin:0 0 10px}
+.prose p,.prose li,.defs dd{line-height:1.6}
+.defs dt{font-weight:700;margin-top:14px}.defs dd{margin:2px 0 0;color:var(--muted)}
