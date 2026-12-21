@@ -9,6 +9,10 @@ It is an interactive version of *From Closed to Open: Practices and Guidelines f
 - mark each action as Yes: addressed, No: yet to be considered, Work in progress, or Not applicable (saved in their own browser)
 - copy their checklist as text, or download a tailored, fillable PDF form with a status drop-down per action
 
+## Template filler
+
+`template-filler/` fills the paper and conference-abstract Word templates from an OSF registration. It writes nothing itself: it copies the registration's own wording into the template bullets and leaves highlighted prompts where details are missing. Runs entirely in the browser. See `template-filler/README.md`; serve with `node template-filler/serve.js` or GitHub Pages (`/template-filler/`).
+
 ## Guided adventure
 
 `index.html` is a choose-your-own-adventure route through the same checklist. Readers pick a discipline, career stage and project scope, then move through Plan, Ethics & governance, Conduct, Publish, Share and Teach chapters. Fork questions add or remove steps, and each step has discipline and career-stage tips plus Ulster resource links. See `PLAN.md` for the design. The Ulster site blocked automated access while this was built, so **all links need a manual click-through before publishing**.

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Paper and abstract templates, filled from your registration</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Paper and abstract templates</h1>
+    <p class="lede">Download the template with your study’s details already in its bullet points, and a clear prompt wherever something is still missing.</p>
+    <ul class="promises">
+      <li><strong>Nothing is written for you.</strong> The site copies your own wording from the registration, or what you type, into the bullets.</li>
+      <li><strong>Nothing leaves your computer.</strong> No upload, no account, no analytics, no outside requests.</li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="s-choose" aria-labelledby="h-choose">
+    <h2 id="h-choose"><span class="n">1</span> Choose what you need</h2>
+    <div class="choices">
+      <label class="choice"><input type="checkbox" id="want-paper" checked>
+        <span><strong>Paper</strong><small>Introduction through conclusion, with the bullets to fill in.</small></span></label>
+      <label class="choice"><input type="checkbox" id="want-abstract" checked>
+        <span><strong>Conference abstract</strong><small>Five paragraphs, a few sentences each.</small></span></label>
+    </div>
+    <p class="blank-links">Just want the empty templates?
+      <a href="templates/Paper_template.docx" download>Paper</a> ·
+      <a href="templates/Conference_abstract_template.docx" download>Conference abstract</a></p>
+  </section>
+
+  <section id="s-reg" aria-labelledby="h-reg">
+    <h2 id="h-reg"><span class="n">2</span> Add your registration</h2>
+    <p>Works with an <strong>OSF Preregistration</strong> saved as a PDF (the “Reading Mode” export) or copied as text. Details like the sample, design and analysis are picked out of it; everything else you add by hand in the next step.</p>
+    <div class="dropzone" id="drop" tabindex="-1">
+      <label class="btn primary" for="file">Choose registration PDF or text file</label>
+      <input type="file" id="file" accept=".pdf,.txt,.md,text/plain,application/pdf" hidden>
+      <span class="or">or drop it here</span>
+    </div>
+    <details class="paste">
+      <summary>Paste the registration text instead</summary>
+      <textarea id="paste" rows="8" placeholder="Paste the text of your OSF registration here" aria-label="Registration text"></textarea>
+      <button type="button" class="btn" id="read-paste">Read this text</button>
+    </details>
+    <p class="alt">
+      <button type="button" class="link" id="use-example">Try it with an example registration</button> ·
+      <button type="button" class="link" id="skip-reg">Skip – I’ll fill everything in by hand</button> ·
+      <label class="link" for="load-file">Continue saved progress</label><input type="file" id="load-file" accept=".json,application/json" hidden>
+    </p>
+    <div id="reg-status" class="status" role="status" aria-live="polite"></div>
+  </section>
+
+  <section id="s-fill" aria-labelledby="h-fill" hidden>
+    <h2 id="h-fill"><span class="n">3</span> Check and complete</h2>
+    <p>Each box is one detail the template asks for. Edit anything that isn’t right. Where a line says <em>Check</em>, I matched it by keyword, so make sure it fits. Put one item per line to get separate sub-bullets.</p>
+    <div class="toolbar">
+      <fieldset class="kind"><legend>Type of study</legend>
+        <label><input type="radio" name="kind" value="experimental" checked> Experiment</label>
+        <label><input type="radio" name="kind" value="naturalistic"> Corpus / naturalistic</label>
+        <label><input type="radio" name="kind" value="both"> Keep both</label>
+      </fieldset>
+      <label class="only"><input type="checkbox" id="only-needed"> Show only what’s still needed</label>
+    </div>
+    <div class="progress" aria-live="polite">
+      <div class="bar"><span id="bar"></span></div>
+      <p id="progress-text"></p>
+    </div>
+    <div id="groups"></div>
+  </section>
+
+  <section id="s-get" aria-labelledby="h-get" hidden>
+    <h2 id="h-get"><span class="n">4</span> Download</h2>
+    <div class="opts">
+      <label><input type="checkbox" id="opt-color" checked> Show filled details in blue</label>
+      <label><input type="checkbox" id="opt-sources" checked> Note where each detail came from</label>
+      <label><input type="checkbox" id="opt-legend" checked> Add a one-line key at the top</label>
+    </div>
+    <div class="downloads">
+      <button type="button" class="btn primary" id="dl-paper">Download paper (.docx)</button>
+      <button type="button" class="btn primary" id="dl-abstract">Download abstract (.docx)</button>
+      <button type="button" class="btn" id="save-progress">Save progress (.json)</button>
+    </div>
+    <div id="dl-status" class="status" role="status" aria-live="polite"></div>
+    <div id="dl-report"></div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Templates are used as supplied; the site only fills bullet points. PDF reading uses a bundled copy of <a href="https://github.com/unjs/unpdf">unpdf</a> and PDF.js, running in your browser.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
