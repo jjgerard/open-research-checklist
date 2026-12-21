@@ -3,13 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Unofficial prototype: an interactive, filterable version of Ulster University's From Closed to Open open research guide.">
+<meta name="description" content="An interactive, filterable version of the From Closed to Open open research guide.">
 <title>From Closed to Open</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
 /* Layout: a working tool. Stage track across the top, filters, then a checklist column with a progress rail beside it (stacks on phones). */
 :root{
-  /* Approximate Ulster palette: swap in official brand values from the University brand guidelines */
   --band:#10203f; --band-ink:#ffffff; --band-muted:#b8c4dc;
   --bg:#f3f5f8; --surface:#ffffff; --ink:#10203f; --muted:#56627a; --line:#d9dfe8;
   --accent:#0072ce; --accent-soft:#e2eefb; --accent-ink:#00508f;
@@ -177,13 +176,13 @@ footer p{margin:0}
 <link rel="stylesheet" href="theme.css">
 </head>
 <body>
-<div class="proto">UNOFFICIAL PROTOTYPE · a format proposal, not a published University resource</div>
 <div class="masthead">
   <div class="mh-top">
-    <span class="wordmark">Ulster University<span>Open Research</span></span>
+    <a class="brand" href="template-filler/index.html"><span class="brand-mark">OR</span><span class="brand-name">Open Research <b>Toolkit</b></span></a>
     <nav class="sitenav" aria-label="Site"><a href="template-filler/index.html">Templates</a><a href="gantt.html">Gantt chart</a><a href="index.html">Open research</a><a href="checklist.html" aria-current="page">Checklist</a></nav>
   </div>
   <header>
+    <p class="eyebrow">Open research · Checklist</p>
     <div class="brandline">
       <svg width="34" height="44" viewBox="0 0 34 44" aria-hidden="true"><path d="M9 20V12a8 8 0 0 1 16 0v1" fill="none" stroke="var(--band-ink)" stroke-width="4" stroke-linecap="round"/><circle cx="17" cy="30" r="12" fill="none" stroke="var(--band-ink)" stroke-width="4"/><circle cx="17" cy="30" r="3.5" fill="var(--band-ink)"/></svg>
       <h1>From Closed to Open</h1>
@@ -257,7 +256,7 @@ footer p{margin:0}
     <h2>About this prototype</h2>
     <p>The content comes from <em>From Closed to Open: Practices and Guidelines for Open Research at Ulster University</em> by Hanna, L., Evans, E., Bond, R., Butter, S., Cahoon, A., Casey, F., McChesney, I. and Shukla, P. (2026), developed by the Open &amp; Responsible Research Workstream and licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. It was inspired by the <a href="https://www.surrey.ac.uk/sites/default/files/2023-10/open-research-checklist.pdf">University of Surrey Open Research Checklist</a> and CONUL's <a href="https://zenodo.org/records/17021307">Navigating open research</a>.</p>
     <p>The guide and its checklist are combined into one page here. Each action has been given a short title, a one-line reason, an effort estimate and an "applies if" tag. <strong>These labels are draft tagging for illustration only</strong>; the workstream would need to confirm which items are genuinely required by policy or funders.</p>
-    <p>Missing a practice? The guide asks for suggestions via <a href="https://www.ulster.ac.uk/staff/l-hanna">the workstream lead</a>. For examples from colleagues, see the <a href="https://www.ulster.ac.uk/research/resources/open-research/get-inspired-by-open-research-at-ulster">Ulster open research case studies</a>.</p>
+    <p>Missing a practice? The guide asks for suggestions via <a href="https://www.ulster.ac.uk/staff/l-hanna">the workstream lead</a>. For examples from colleagues, see the <a href="https://www.ulster.ac.uk/research/resources/open-research/get-inspired-by-open-research-at-ulster">Open research case studies</a>.</p>
   </footer>
 </div>
 
@@ -322,7 +321,7 @@ const I = [
  ["publish","Pure & your profile","Create a Pure Datasets record for published data","Counts toward reporting and links your data to your papers.","Create a metadata record in Pure Datasets for published research data to support reporting and enhance your research profile.","exp","quick",[],[["Pure Datasets","https://pure.ulster.ac.uk/en/datasets/"],["Archiving and sharing data",U+"rdm/archiving-and-sharing-completed-research-data"]]],
  ["publish","Pure & your profile","Check altmetrics and citations in Pure","See where your work is being discussed.","Monitor the reach and impact of your research using altmetrics and citation data in the Pure Portal.","go","quick",[],[["Citations and altmetrics (PDF)","https://www.ulster.ac.uk/__data/assets/pdf_file/0006/1898781/citations-and-altmetrics-in-pure.pdf"]]],
  ["publish","Articles & proceedings","Post a preprint","Gets your findings out months before formal publication.","Share a preprint of your article to enable early dissemination of your research.","rec","quick",[],[["Publishing open access",U+"open-research/openess/publish-open-access"]]],
- ["publish","Articles & proceedings","Publish open access, using Ulster's agreements","Many journals are already covered at no cost to you.","Make research articles and conference proceedings open access. Explore publisher agreements and UKRI open access funding available at Ulster. Use Think. Check. Submit. to select a trusted journal.","exp","quick",[],[["Publisher agreements",L+"publishers"],["UKRI OA funding",L+"funder_requirements/journals"],["Think. Check. Submit.","https://thinkchecksubmit.org/"]],"Library Open Access team"],
+ ["publish","Articles & proceedings","Publish open access, using your institution's agreements","Many journals are already covered at no cost to you.","Make research articles and conference proceedings open access. Explore publisher agreements and UKRI open access funding available at your institution. Use Think. Check. Submit. to select a trusted journal.","exp","quick",[],[["Publisher agreements",L+"publishers"],["UKRI OA funding",L+"funder_requirements/journals"],["Think. Check. Submit.","https://thinkchecksubmit.org/"]],"Library Open Access team"],
  ["publish","Articles & proceedings","Add a rights retention statement on submission","Lets you share your accepted manuscript regardless of publisher terms.","Include a rights retention statement in all submitted articles and conference proceedings.","exp","quick",[],[["Rights retention",L+"rightsretention"]]],
  ["publish","Articles & proceedings","Include a data access statement","Required even when there's no data. Say so explicitly.","Include a data access statement in all your research publications, including those that do not contain data (e.g. theoretical work or review articles).","exp","quick",[],[["Data access statements",U+"rdm/rdm-support"]]],
  ["publish","Articles & proceedings","Choose a reuse-friendly licence (e.g. CC BY)","Determines whether others can legally reuse your work.","Apply copyright licences that support the sharing and reuse of your research outputs.","rec","quick",[],[["Copyright and licences",L+"copyright_and_licences"]]],
@@ -488,7 +487,7 @@ async function buildPdf(opts){
     text("From Closed to Open",M,H-26,FB,first?11:11,first?PALE:WHITE);
     if(!first){right("Open research checklist",W-M,H-26,F,10,PALE);y=H-h-22;return;}
     text("Open research checklist",M,H-80,FB,28,WHITE);
-    text("As open as possible, as closed as necessary  ·  Ulster University open research guide",M,H-102,F,11,PALE);
+    text("As open as possible, as closed as necessary  ·  open research guide",M,H-102,F,11,PALE);
     page.drawRectangle({x:0,y:H-h-16,width:W,height:16,color:BLUE});
     const ban="UNOFFICIAL PROTOTYPE  ·  A FORMAT PROPOSAL, NOT A PUBLISHED UNIVERSITY RESOURCE";
     text(ban,(W-FB.widthOfTextAtSize(ban,7.5))/2,H-h-11,FB,7.5,WHITE);

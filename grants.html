@@ -8,7 +8,6 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
 :root{
-  /* Approximate Ulster palette (same as checklist.html): swap in official brand values */
   --band:#10203f; --band-ink:#fff; --band-muted:#b8c4dc;
   --bg:#f3f5f8; --surface:#fff; --ink:#10203f; --muted:#56627a; --line:#d9dfe8;
   --accent:#0072ce; --accent-soft:#e2eefb; --accent-ink:#00508f;
@@ -175,9 +174,8 @@ input[type=file]{font:inherit;max-width:100%}
 <link rel="stylesheet" href="theme.css">
 </head>
 <body>
-<div class="proto">UNOFFICIAL PROTOTYPE · a format proposal, not a published University resource</div>
 <div class="band"><div class="wrap">
-  <span class="wordmark">Ulster University<span>Grant Application Adventure</span></span>
+  <a class="brand" href="template-filler/index.html"><span class="brand-mark">OR</span><span class="brand-name">Open Research <b>Toolkit</b></span></a>
   <nav class="sitenav" aria-label="Site"><a href="template-filler/index.html">Templates</a><a href="gantt.html">Gantt chart</a><a href="index.html">Open research</a><a href="checklist.html">Checklist</a><button type="button" id="restart">Start again</button></nav>
 </div></div>
 
@@ -186,7 +184,7 @@ input[type=file]{font:inherit;max-width:100%}
   <div id="stage" class="scene" tabindex="-1" aria-live="polite"></div>
 
   <footer>
-    <p class="dis"><b>Check before relying on it.</b> Scheme facts are summarised from each funder's own web pages as seen in October 2026 and change often, sometimes between calls. The week offsets that set "decide by" dates are suggested planning times, not funder requirements. Always follow the live call text, your funder's terms, and the advice of the Ulster research office and research finance team.</p>
+    <p class="dis"><b>Check before relying on it.</b> Scheme facts are summarised from each funder's own web pages as seen in October 2026 and change often, sometimes between calls. The week offsets that set "decide by" dates are suggested planning times, not funder requirements. Always follow the live call text, your funder's terms, and the advice of your research office and research finance team.</p>
     <p>Funders covered: <a href="https://www.ukri.org/">UKRI</a> (AHRC, BBSRC, EPSRC, ESRC, MRC, NERC, STFC, Innovate UK), <a href="https://www.leverhulme.ac.uk/">Leverhulme Trust</a>, <a href="https://www.thebritishacademy.ac.uk/funding/">British Academy</a>, <a href="https://wellcome.org/research-funding">Wellcome</a>, <a href="https://www.nuffieldfoundation.org/funding-for-research">Nuffield Foundation</a>, <a href="https://royalsociety.org/grants/">Royal Society</a>, <a href="https://raeng.org.uk/">Royal Academy of Engineering</a>, <a href="https://www.nihr.ac.uk/funding">NIHR</a>, the <a href="https://erc.europa.eu/apply-grant">ERC</a> and <a href="https://www.ukri.org/apply-for-funding/horizon-europe/">Horizon Europe</a>.</p>
     <p>Your choices and notes are stored only in this browser.</p>
   </footer>
@@ -194,9 +192,9 @@ input[type=file]{font:inherit;max-width:100%}
 
 <script>
 const U="https://www.ulster.ac.uk/research/resources/";
-const HUB=["Ulster research hub","https://www.ulster.ac.uk/research"];
-const GE=["Ulster governance and ethics",U+"governance-and-ethics"];
-const RDM=["Ulster research data management",U+"research-data-management"];
+const HUB=["Research hub","https://www.ulster.ac.uk/research"];
+const GE=["Governance and ethics",U+"governance-and-ethics"];
+const RDM=["Research data management",U+"research-data-management"];
 const UK="https://www.ukri.org/apply-for-funding/";
 
 /* ---------- Schemes ----------
@@ -393,11 +391,11 @@ const S=[
   opts:["Principal Investigator","Co-Investigator","Fellow","Teaching or admin cover arranged","Head of school support agreed"],
   facts:["commit"],
   help:"Your head of school and research office."},
- {id:"d-office",t:"d",ch:"choose",wk:20,title:"Who at Ulster needs to know, and what are their internal deadlines?",
+ {id:"d-office",t:"d",ch:"choose",wk:20,title:"Who at your institution needs to know, and what are their internal deadlines?",
   why:"Universities often have an internal deadline well before the funder's, plus demand-management limits, internal peer review or expression-of-interest rounds. Missing these can stop you applying.",
   opts:["Research office contacted","Internal deadline confirmed","Internal peer review booked","Expression of interest needed","Demand management or application limit checked"],
   links:[HUB],
-  help:"Your research office and research finance team (find them via the Ulster research hub)."},
+  help:"Your research office and research finance team (find them via your institution's research hub)."},
  {id:"d-host",t:"d",ch:"choose",wk:20,w:p=>p.sch&&(p.sch.type==="fellowship"||rq(p,"mentor")),title:"Who will be your mentor, host or sponsor, and who will write references?",
   why:"Fellowship panels look for a credible environment around you. Mentors and referees need weeks of notice, not days.",
   opts:["Mentor identified","Host department support letter requested","Referees asked","Environment statement drafted"],
@@ -423,12 +421,12 @@ const S=[
   why:"Some funders need ethics information at application, others before the award starts. Approvals can take months, so decide the route and plan for it.",
   opts:["Ethics route identified","Data protection assessment needed","Sponsorship or NHS approvals needed","Animal, biosafety or site permissions","Vulnerable participants considered"],
   links:[GE],
-  help:"Ulster research governance and ethics team."},
+  help:"Your research governance and ethics team."},
  {id:"d-open",t:"d",ch:"design",wk:12,title:"What is your data management and open research plan?",
   why:"Most funders require a data management and sharing plan, and open access for outputs. Decide where data will live and who looks after it, then cost it.",
   opts:["Data types and volumes listed","Repository chosen","Licence and access terms chosen","Costs of storage and curation included","Open access publishing costs included"],
-  links:[RDM,["Open research adventure at Ulster","index.html"]],
-  help:"Ulster data stewards and the library open access team. The Open Research Adventure on this site walks through the same decisions in more detail."},
+  links:[RDM,["Open research adventure","index.html"]],
+  help:"Your data stewards and the library open access team. The Open Research Adventure on this site walks through the same decisions in more detail."},
  {id:"d-intl",t:"d",ch:"design",wk:12,w:p=>p.F.has("intl"),title:"Which international rules affect your plan?",
   why:"Funder eligibility, spending outside the UK, data transfer and research security can all shape what you can include and who can be a partner. Check early.",
   opts:["Partner country eligibility checked","International data transfer plan","Research security or export-control screening","Overseas costs allowed by funder","UK association status checked"],
@@ -456,7 +454,7 @@ const S=[
  {id:"d-impact",t:"d",ch:"build",wk:6,title:"How will the work reach people who can use it, and how will you handle equality, diversity and inclusion?",
   why:"Impact pathways, public engagement and inclusive practice are assessed or expected by many funders. Decide the audiences and activities early so they are costed and credible.",
   opts:["Audiences and users identified","Engagement activities planned","Partner or user input secured","EDI considerations addressed","Plain-language summary drafted"],
-  help:"Ulster public engagement and impact staff."},
+  help:"Your public engagement and impact staff."},
  {id:"d-draft",t:"d",ch:"submit",wk:4,title:"Who will read your draft, and when?",
   why:"Fresh readers find what you cannot see. Book expert and non-expert readers and a mock panel while the draft still has time to change.",
   opts:["Expert internal reviewer booked","Non-specialist reader booked","Mock panel or internal peer review","Time to revise after comments","Language and style check"]},
@@ -1366,7 +1364,7 @@ function renderSummary(){
   <div class="dl"><button class="btn" id="dlmd">Download (Markdown)</button><button class="btn" id="dldoc">Download (Word)</button>${dl?`<button class="btn" id="dlics">Add to calendar (.ics)</button>`:""}<button class="btn ghost" id="dljson">Save progress file</button><label class="btn ghost" for="ld" style="cursor:pointer">Load a saved file</label><input type="file" id="ld" accept=".json,application/json" hidden></div>
   <div class="actions"><button class="btn ghost" id="copy">Copy as text</button><button class="btn ghost" id="print">Print</button><button class="btn ghost" id="again">Revisit from the start</button><button class="btn ghost" id="chg">Choose a different grant</button></div>
   <span class="status" id="cs" role="status"></span><textarea id="fb" hidden readonly aria-label="Plan text"></textarea>
-  <p class="story">Share this with your research office early. They will tell you about internal deadlines, costing and sign-off. Start from the <a href="${HUB[1]}" target="_blank" rel="noopener">Ulster research hub ↗</a>.</p>`;
+  <p class="story">Share this with your research office early. They will tell you about internal deadlines, costing and sign-off. Start from the <a href="${HUB[1]}" target="_blank" rel="noopener">Research hub ↗</a>.</p>`;
   $("stage").querySelectorAll("[data-j]").forEach(a=>a.onclick=e=>{e.preventDefault();go(a.dataset.j);});
   $("again").onclick=()=>go(path()[0].id);
   $("chg").onclick=()=>go("start");

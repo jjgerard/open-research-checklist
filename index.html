@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Unofficial prototype: a choose-your-own-adventure route through Ulster University's open research checklist, tailored to your discipline, career stage and project.">
+<meta name="description" content="A choose-your-own-adventure route through an open research checklist, tailored to your discipline, career stage and project.">
 <title>Open Research Adventure</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
 :root{
-  /* Approximate Ulster palette (same as checklist.html): swap in official brand values */
   --band:#10203f; --band-ink:#fff; --band-muted:#b8c4dc;
   --bg:#f3f5f8; --surface:#fff; --ink:#10203f; --muted:#56627a; --line:#d9dfe8;
   --accent:#0072ce; --accent-soft:#e2eefb; --accent-ink:#00508f;
@@ -121,9 +120,8 @@ footer p{margin:0}
 <link rel="stylesheet" href="theme.css">
 </head>
 <body>
-<div class="proto">UNOFFICIAL PROTOTYPE · a format proposal, not a published University resource</div>
 <div class="band"><div class="wrap">
-  <span class="wordmark">Ulster University<span>Open Research Adventure</span></span>
+  <a class="brand" href="template-filler/index.html"><span class="brand-mark">OR</span><span class="brand-name">Open Research <b>Toolkit</b></span></a>
   <nav class="sitenav" aria-label="Site"><a href="template-filler/index.html">Templates</a><a href="gantt.html">Gantt chart</a><a href="index.html" aria-current="page">Open research</a><a href="checklist.html">Checklist</a><button type="button" id="restart">Start again</button></nav>
 </div></div>
 
@@ -133,7 +131,7 @@ footer p{margin:0}
 
   <footer>
     <p class="dis"><b>Check before relying on it.</b> The Expected / Recommended / Going further labels, effort estimates and discipline tips are draft tagging for illustration. They are not confirmed by the Open &amp; Responsible Research Workstream. Always follow current University policy, your funder's terms and the advice of Research Governance and Ethics.</p>
-    <p>Checklist content is based on <em>From Closed to Open: Practices and Guidelines for Open Research at Ulster University</em> (Hanna, L., Evans, E., Bond, R., Butter, S., Cahoon, A., Casey, F., McChesney, I. and Shukla, P., 2026), licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Resource links point to <a href="https://www.ulster.ac.uk/research/resources/open-research">Ulster's open research pages</a>, <a href="https://www.ulster.ac.uk/research/resources/governance-and-ethics">governance and ethics</a> and <a href="https://www.ulster.ac.uk/research">the research hub</a>.</p>
+    <p>Checklist content is based on <em>From Closed to Open: Practices and Guidelines for Open Research at Ulster University</em> (Hanna, L., Evans, E., Bond, R., Butter, S., Cahoon, A., Casey, F., McChesney, I. and Shukla, P., 2026), licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Resource links point to <a href="https://www.ulster.ac.uk/research/resources/open-research">the open research pages</a>, <a href="https://www.ulster.ac.uk/research/resources/governance-and-ethics">governance and ethics</a> and <a href="https://www.ulster.ac.uk/research">the research hub</a>.</p>
     <p>Your choices and progress are stored only in this browser.</p>
   </footer>
 </main>
@@ -141,8 +139,8 @@ footer p{margin:0}
 <script>
 const U="https://www.ulster.ac.uk/research/resources/";
 const L="https://guides.library.ulster.ac.uk/openaccess/";
-const HUB=["Ulster research hub","https://www.ulster.ac.uk/research"];
-const OR=["Open research at Ulster",U+"open-research"];
+const HUB=["Research hub","https://www.ulster.ac.uk/research"];
+const OR=["Open research guidance",U+"open-research"];
 const GE=["Governance and ethics",U+"governance-and-ethics"];
 
 /* ---------- Profile options ---------- */
@@ -330,7 +328,7 @@ const S=[
  why:"Gets your findings out months before formal publication.",
  tips:{sci:"Preprint servers such as arXiv are standard in many fields.",health:"medRxiv and bioRxiv are common; check your target journal's policy.",hum:"Several humanities preprint and working-paper servers exist; check journal policy first."},
  links:[["Publishing open access",U+"open-research/openess/publish-open-access"]]},
-{id:"u-oa",ch:"publish",t:"a",title:"Publish open access, using Ulster's agreements",lvl:"exp",eff:"quick",w:p=>p.F.has("articles"),
+{id:"u-oa",ch:"publish",t:"a",title:"Publish open access, using your institution's agreements",lvl:"exp",eff:"quick",w:p=>p.F.has("articles"),
  why:"Many journals are already covered at no cost to you.",
  tips:{pgr:"Ask your supervisor which journals are covered before you pick where to submit."},
  links:[["Publisher agreements",L+"publishers"],["UKRI OA funding",L+"funder_requirements/journals"],["Think. Check. Submit.","https://thinkchecksubmit.org/"],["Publishing open access",U+"open-research/openess/publish-open-access"]],
@@ -416,7 +414,7 @@ const HOW={
  eg:"Interview study: 24 audio recordings (WAV, ~12 GB), transcripts (DOCX), consent forms (PDF, confidential), a coding frame (XLSX), and analysis scripts (R)."},
 "p-stat":{steps:["Write your research question and design in a paragraph or two.","Ask a statistician or data scientist for a short meeting before you finalise sample size or methods.","Record what was agreed in your DMP or protocol."],
  eg:"Before recruiting, you ask a methods colleague to check your power calculation. They suggest a mixed-effects model, which changes how many participants you need."},
-"p-dmp":{steps:["Open your funder's DMP template or the Ulster RDM guidance and slide deck.","Work through the themes: data description, standards, consent, storage, metadata, access, and responsibilities.","Keep it short (1 to 4 pages is usual) and name who is responsible for each task.","Share it with your supervisor, PI or collaborators and store it with the project."],
+"p-dmp":{steps:["Open your funder's DMP template or your institution's RDM guidance and slide deck.","Work through the themes: data description, standards, consent, storage, metadata, access, and responsibilities.","Keep it short (1 to 4 pages is usual) and name who is responsible for each task.","Share it with your supervisor, PI or collaborators and store it with the project."],
  eg:"Storage: \"Working data are held on the University's secured network drive with daily backup. Anonymised data will be deposited in Pure with a CC BY licence by the end of the project.\""},
 "p-reuse":{steps:["Search discipline repositories, a general repository (e.g. Zenodo), and Pure for existing data and code.","Check the licence and any access conditions before you rely on a dataset.","Record sources and versions, then cite them."],
  eg:"You find a public dataset with a CC BY licence, record its DOI and version in your DMP, and cite it in your methods section."},
@@ -477,8 +475,8 @@ const HOW={
  eg:"\"open research; research data management; reproducibility\""},
 "u-pre":{steps:["Check your target journal's preprint policy.","Choose a preprint server for your field.","Post the version you submit and add the preprint link and DOI to Pure."],
  eg:"Post to a preprint server on the day you submit, then update the record on acceptance."},
-"u-oa":{steps:["Check whether your journal is covered by an Ulster publisher agreement.","If funded by UKRI, check the funding route and requirements.","Check the journal with Think. Check. Submit. before you submit.","Upload the accepted manuscript to Pure; the Open Research team can advise."],
- eg:"Your journal is on a publisher agreement list, so you select the open access option at acceptance and use your Ulster email."},
+"u-oa":{steps:["Check whether your journal is covered by an institutional publisher agreement.","If funded by UKRI, check the funding route and requirements.","Check the journal with Think. Check. Submit. before you submit.","Upload the accepted manuscript to Pure; the Open Research team can advise."],
+ eg:"Your journal is on a publisher agreement list, so you select the open access option at acceptance and use your institutional email."},
 "u-rrs":{steps:["Add the statement to your submission (cover letter and acknowledgments).","Check the Library guide for current wording and who is covered; the policy covers academic and research staff automatically, and PGRs can opt in.","Keep a copy of the submitted statement."],
  eg:"\"For the purpose of open access, the author has applied a CC BY public copyright licence to any Author Accepted Manuscript version arising from this submission.\""},
 "u-das":{steps:["Say where the data are, or why they can't be shared.","Add a DOI or link if there is one.","Include a statement even if there are no data."],
@@ -531,7 +529,7 @@ const NOTE={
 "p-prereg":"OSF registrations and preprints are not affected by the OSF Projects changes announced by the Center for Open Science (11 August 2026), so OSF remains an option for preregistration. Check the COS page for current details.",
 "s-dep":"Using OSF Projects to store data? The Center for Open Science has announced that OSF Projects will become read-only on 19 February 2027, and new projects can't be created after 16 November 2026. Copy your data to a repository with a DOI (such as Zenodo, a discipline repository, or Pure) in good time, and check the COS page for current dates."
 };
-/* Extra Ulster guidance links, added to each step's own links */
+/* Extra guidance links, added to each step's own links */
 const ADD={
 "p-dmp":[["Looking after your data during your project",U+"rdm/looking-after-your-data-during-your-project"],["RDM support",U+"rdm/rdm-support"]],
 "p-limits":[["Research policies and procedures","https://www.ulster.ac.uk/research/policies"]],
@@ -544,7 +542,7 @@ const ADD={
 "c-dmp":[["Looking after your data during your project",U+"rdm/looking-after-your-data-during-your-project"]],
 "c-meta":[["RDM support",U+"rdm/rdm-support"]],
 "u-orcid":[["ORCID overview and Pure integration",U+"home/orcid-overview-and-pure-integration"]],
-"u-pure":[["Pure at Ulster (Library guide)",L+"PureUlster"]],
+"u-pure":[["Pure (Library guide)",L+"PureUlster"]],
 "u-pre":[["Preprints and preregistration (Library guide)",L+"publishingOA/preprints"]],
 "u-oa":[["What is open access?",L+"WhatIsOpenAccess"],["Ensuring your article complies with the UKRI policy",U+"outputs/openaccess/new-ukri-open-access-policy/ways-to-ensure-your-article-complies"],["REF 2029 open access policy",L+"REF"],["Open Access and Pure policy (PDF)","https://www.ulster.ac.uk/__data/assets/pdf_file/0012/1829289/Open-Access-and-PURE-Policy.pdf"]],
 "u-rrs":[["Ensuring your article complies with the UKRI policy",U+"outputs/openaccess/new-ukri-open-access-policy/ways-to-ensure-your-article-complies"]],
@@ -552,7 +550,7 @@ const ADD={
 "u-bukri":[["UKRI long-form publications",U+"outputs/openaccess/new-ukri-open-access-policy/ensuring-your-long-form-publications-comply-with-the-new-ukri-policy"]],
 "u-thesis":[["Theses (Library guide)",L+"theses"]],
 "s-dep":[["OSF is changing (Center for Open Science)","https://www.cos.io/osf-changes"],["OSF changes: information for Manchester researchers","https://www.manchester.ac.uk/about/news/osf-changes-info-for-manchester-researchers/"],["Open Access and Pure policy (PDF)","https://www.ulster.ac.uk/__data/assets/pdf_file/0012/1829289/Open-Access-and-PURE-Policy.pdf"]],
-"s-pureds":[["Using Pure for datasets (2020 PDF; check it is current)","https://www.ulster.ac.uk/__data/assets/pdf_file/0004/668722/Using-PURE-for-datasets-1-Oct-2020.pdf"],["Pure at Ulster (Library guide)",L+"PureUlster"]],
+"s-pureds":[["Using Pure for datasets (2020 PDF; check it is current)","https://www.ulster.ac.uk/__data/assets/pdf_file/0004/668722/Using-PURE-for-datasets-1-Oct-2020.pdf"],["Pure (Library guide)",L+"PureUlster"]],
 "s-lic":[["Open licensing for research",U+"open-research/licensing-and-copyright"]]
 };
 
@@ -560,8 +558,8 @@ const ADD={
 const OPTS={
 "p-data":["What counts as data in your project?",["Survey or questionnaire responses","Interview or focus group recordings and transcripts","Observations or field notes","Images, audio or video","Archival or historical sources","Experimental or instrument measurements","Clinical, health or administrative records","Code, models or software","Creative works or documentation of practice","Existing datasets I will reuse"]],
 "p-stat":["How will you get statistical or data science input?",["A named colleague or collaborator","My supervisor or PI","School or Faculty methods support","A paid consultant","Not needed for my design","Not decided yet"]],
-"p-dmp":["How will you write your DMP?",["Using my funder's template","Using the Ulster RDM guidance and slide deck","Using a DMP tool","In my own document","I already have one","I will contact the RDM team for help"]],
-"p-reuse":["Where will you look for existing data, code or outputs?",["A discipline repository","Zenodo or Figshare","Pure / Ulster research portal","UK Data Service or national archives","GitHub or GitLab","Funder or project websites","Nothing to reuse"]],
+"p-dmp":["How will you write your DMP?",["Using my funder's template","Using your institution's RDM guidance and slide deck","Using a DMP tool","In my own document","I already have one","I will contact the RDM team for help"]],
+"p-reuse":["Where will you look for existing data, code or outputs?",["A discipline repository","Zenodo or Figshare","Pure / your institutional research portal","UK Data Service or national archives","GitHub or GitLab","Funder or project websites","Nothing to reuse"]],
 "p-limits":["What might limit how open you can be?",["Personal or identifiable data","Commercial or IP interests","Security or confidentiality","Cultural or Indigenous data governance","Third-party copyright","Funder or partner terms","Nothing known yet"]],
 "p-prereg":["Where will you preregister?",["OSF Registries","A discipline or clinical trial registry","A journal Registered Report (Stage 1)","A time-stamped repository deposit","Not decided yet","I will not preregister"]],
 "p-rr":["Where are you with a Registered Report?",["I have identified a journal","I am writing the Stage 1 protocol","Not suitable for this study","I will consider it later"]],
@@ -681,7 +679,7 @@ function picker(list,key,onPick,q){
 function renderStart(){
   $("stage").innerHTML=`<span class="eyebrow">A choose-your-own-adventure</span>
   <h1>Your open research journey</h1>
-  <p class="story lead"><strong>As open as possible, as closed as necessary.</strong> Tell us who you are and what you are working on. We will walk you through only the open research actions that matter for you, with Ulster resources at each step and tips for your discipline and career stage.</p>
+  <p class="story lead"><strong>As open as possible, as closed as necessary.</strong> Tell us who you are and what you are working on. We will walk you through only the open research actions that matter for you, with resources at each step and tips for your discipline and career stage.</p>
   <p class="story">It takes about 3 minutes to set up, and you can leave and return any time: your choices stay in this browser. Prefer a flat list? Use the <a href="checklist.html">full checklist</a>.</p>
   <div class="actions">${profileDone()?`<button class="btn" id="resume">Continue my journey</button>`:""}<button class="btn ${profileDone()?"ghost":""}" id="begin">${profileDone()?"Change my choices":"Begin"}</button></div>`;
   $("begin").onclick=()=>go("d");
@@ -759,7 +757,7 @@ function renderScene(s){
     ${tip.map(t=>`<p class="tip"><b>${esc(t[0])}</b>${esc(t[1])}</p>`).join("")}
     ${s.note?`<p class="warnbox"><b>Heads up</b>${esc(s.note)}</p>`:""}
     ${s.how?`<div class="how"><h3>How to do it</h3><ol>${s.how.steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ol><p class="eg"><b>Example</b>${esc(s.how.eg)}</p></div>`:""}
-    ${links?`<div class="res"><h3>Ulster guidance and resources</h3><ul>${links}</ul></div>`:""}
+    ${links?`<div class="res"><h3>Guidance and resources</h3><ul>${links}</ul></div>`:""}
     ${s.help?`<p class="help"><b>Who can help:</b> ${s.help}</p>`:""}
     ${s.opts?`<div class="opts"><p class="q">${esc(s.opts[0])} <span class="mark">Select all that apply</span></p>
       <div class="chips" role="group" aria-label="${esc(s.opts[0])}">${s.opts[1].map(o=>`<button type="button" class="chip" data-o="${esc(o)}" aria-pressed="${(st.pick[s.id]||[]).includes(o)}">${esc(o)}</button>`).join("")}<button type="button" class="chip" data-o="__other" aria-pressed="${(st.pick[s.id]||[]).includes("__other")}">Other</button></div>
@@ -796,7 +794,7 @@ function report(){
 }
 const BOX={"Yes: addressed":"[x]","Work in progress":"[~]","Not applicable to my research":"[-]"};
 function summaryText(md){
-  const r=report(), L=[md?"# My open research checklist (Ulster University)":"My open research checklist (Ulster University)",r.profile,"","Prepared: "+new Date().toLocaleDateString("en-GB"),""];
+  const r=report(), L=[md?"# My open research checklist":"My open research checklist",r.profile,"","Prepared: "+new Date().toLocaleDateString("en-GB"),""];
   r.chapters.forEach(c=>{
     L.push(md?"## "+c.name:c.name.toUpperCase(),"");
     c.items.forEach(i=>{
@@ -815,7 +813,7 @@ function download(name,type,text){
 function wordDoc(){
   const r=report();
   return `<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>My open research checklist</title></head><body style="font-family:Calibri,Arial,sans-serif">
-<h1>My open research checklist (Ulster University)</h1><p>${esc(r.profile)}<br>Prepared: ${new Date().toLocaleDateString("en-GB")}</p>
+<h1>My open research checklist</h1><p>${esc(r.profile)}<br>Prepared: ${new Date().toLocaleDateString("en-GB")}</p>
 ${r.chapters.map(c=>`<h2>${esc(c.name)}</h2><table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%"><tr><th align="left">Step</th><th align="left">Status</th><th align="left">My choices</th></tr>${c.items.map(i=>`<tr><td>${esc(i.title)}<br><small>${esc(i.level)}</small></td><td>${esc(i.status)}</td><td>${i.picks.length?esc(i.picks.join("; ")):""}</td></tr>`).join("")}</table>`).join("")}
 <p><small>Unofficial prototype based on From Closed to Open (CC BY 4.0).</small></p></body></html>`;
 }
@@ -853,7 +851,7 @@ function renderSummary(){
   <div class="dl"><button class="btn" id="dlmd">Download (Markdown)</button><button class="btn" id="dldoc">Download (Word)</button><button class="btn ghost" id="dljson">Save progress file</button><label class="btn ghost" for="ld" style="cursor:pointer">Load a saved file</label><input type="file" id="ld" accept=".json,application/json" hidden></div>
   <div class="actions"><button class="btn ghost" id="copy">Copy as text</button><button class="btn ghost" id="print">Print</button><button class="btn ghost" id="again">Revisit from the start</button></div>
   <span class="status" id="cs" role="status"></span><textarea id="fb" hidden readonly aria-label="Checklist text"></textarea>
-  <p class="story">Your choices are also saved automatically in this browser. Paste the text into a DMP, PDR or supervision record. For help, start at <a href="${U}open-research" target="_blank" rel="noopener">Open research at Ulster ↗</a> or the <a href="${U}governance-and-ethics" target="_blank" rel="noopener">Governance and ethics ↗</a> pages.</p>`;
+  <p class="story">Your choices are also saved automatically in this browser. Paste the text into a DMP, PDR or supervision record. For help, start at <a href="${U}open-research" target="_blank" rel="noopener">Open research guidance ↗</a> or the <a href="${U}governance-and-ethics" target="_blank" rel="noopener">Governance and ethics ↗</a> pages.</p>`;
   $("stage").querySelectorAll("[data-j]").forEach(a=>a.onclick=e=>{e.preventDefault();go(a.dataset.j);});
   $("again").onclick=()=>go(path()[0].id);
   $("print").onclick=()=>window.print();

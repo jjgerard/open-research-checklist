@@ -1,6 +1,6 @@
 # From Closed to Open: open research checklist (prototype)
 
-**Unofficial prototype.** This is a format proposal, not a published Ulster University resource.
+**Unofficial prototype.** This is a format proposal.
 
 It is an interactive version of *From Closed to Open: Practices and Guidelines for Open Research at Ulster University*. Researchers can:
 
@@ -15,7 +15,7 @@ It is an interactive version of *From Closed to Open: Practices and Guidelines f
 
 ## Guided adventure
 
-`index.html` is a choose-your-own-adventure route through the same checklist. Readers pick a discipline, career stage and project scope, then move through Plan, Ethics & governance, Conduct, Publish, Share and Teach chapters. Fork questions add or remove steps, and each step has discipline and career-stage tips plus Ulster resource links. See `PLAN.md` for the design. The Ulster site blocked automated access while this was built, so **all links need a manual click-through before publishing**.
+`index.html` is a choose-your-own-adventure route through the same checklist. Readers pick a discipline, career stage and project scope, then move through Plan, Ethics & governance, Conduct, Publish, Share and Teach chapters. Fork questions add or remove steps, and each step has discipline and career-stage tips plus resource links. See `PLAN.md` for the design. The linked sites blocked automated access while this was built, so **all links need a manual click-through before publishing**.
 
 ## Grant application adventure
 
