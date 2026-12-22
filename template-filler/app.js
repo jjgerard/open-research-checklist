@@ -196,7 +196,6 @@ async function loadProgress(file) {
 $('file').addEventListener('change', e => e.target.files[0] && readFile(e.target.files[0]));
 $('load-file').addEventListener('change', e => e.target.files[0] && loadProgress(e.target.files[0]));
 $('read-paste').addEventListener('click', () => { const t = $('paste').value; if (t.trim()) applyRegistration(t, 'pasted text'); });
-$('skip-reg').addEventListener('click', () => $('s-fill').scrollIntoView({ behavior: 'smooth', block: 'start' }));
 $('use-example').addEventListener('click', async () => {
   const r = await fetch('examples/OSF_registration_example.pdf');
   await readFile(new File([await r.arrayBuffer()], 'OSF_registration_example.pdf', { type: 'application/pdf' }));
