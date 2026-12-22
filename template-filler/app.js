@@ -45,7 +45,8 @@ async function readFile(file) {
 function applyRegistration(text, name) {
   const r = parseRegistration(text);
   state.regName = name;
-  state.edits = {};
+  // keep anything the user typed into a box the previous registration hadn't filled
+  state.edits = Object.fromEntries(Object.entries(state.edits).filter(([id]) => !state.derived[id]));
   if (!r.recognised) {
     state.items = {}; state.derived = {};
     setStatus('reg-status', el('div', { class: 'warn' },
@@ -137,7 +138,6 @@ function updateCounts() {
   $('save-progress').disabled = false;
 }
 function showFill() {
-  $('s-fill').hidden = false; $('s-get').hidden = false;
   buildForm();
   $('s-fill').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
@@ -196,7 +196,7 @@ async function loadProgress(file) {
 $('file').addEventListener('change', e => e.target.files[0] && readFile(e.target.files[0]));
 $('load-file').addEventListener('change', e => e.target.files[0] && loadProgress(e.target.files[0]));
 $('read-paste').addEventListener('click', () => { const t = $('paste').value; if (t.trim()) applyRegistration(t, 'pasted text'); });
-$('skip-reg').addEventListener('click', () => { state.items = {}; state.derived = {}; state.edits = {}; state.regName = ''; setStatus('reg-status', el('p', {})); showFill(); });
+$('skip-reg').addEventListener('click', () => $('s-fill').scrollIntoView({ behavior: 'smooth', block: 'start' }));
 $('use-example').addEventListener('click', async () => {
   const r = await fetch('examples/OSF_registration_example.pdf');
   await readFile(new File([await r.arrayBuffer()], 'OSF_registration_example.pdf', { type: 'application/pdf' }));
@@ -212,3 +212,6 @@ for (const t of Object.values(TEMPLATES)) {
 }
 $('only-needed').addEventListener('change', updateCounts);
 $('save-progress').addEventListener('click', saveProgress);
+
+// the fields are there from the start, empty until a registration is added
+buildForm();

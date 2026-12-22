@@ -55,15 +55,15 @@
     </details>
     <p class="alt">
       <button type="button" class="link" id="use-example">Try it with an example registration</button> ·
-      <button type="button" class="link" id="skip-reg">Skip – I’ll fill everything in by hand</button> ·
+      <button type="button" class="link" id="skip-reg">Skip – I’ll fill the boxes in by hand</button> ·
       <label class="link" for="load-file">Continue saved progress</label><input type="file" id="load-file" accept=".json,application/json" hidden>
     </p>
     <div id="reg-status" class="status" role="status" aria-live="polite"></div>
   </section>
 
-  <section id="s-fill" aria-labelledby="h-fill" hidden>
+  <section id="s-fill" aria-labelledby="h-fill">
     <h2 id="h-fill"><span class="n">3</span> Check and complete</h2>
-    <p>Each box is one detail the template asks for. Edit anything that isn’t right. Where a line says <em>Check</em>, I matched it by keyword, so make sure it fits. Put one item per line to get separate sub-bullets.</p>
+    <p>Each box is one detail the template asks for. Type your own answers here, or add a registration above and they fill in automatically. Edit anything that isn’t right. Where a line says <em>Check</em>, I matched it by keyword, so make sure it fits. Put one item per line to get separate sub-bullets.</p>
     <div class="toolbar">
       <fieldset class="kind"><legend>Type of study</legend>
         <label><input type="radio" name="kind" value="experimental" checked> Experiment</label>
@@ -79,7 +79,7 @@
     <div id="groups"></div>
   </section>
 
-  <section id="s-get" aria-labelledby="h-get" hidden>
+  <section id="s-get" aria-labelledby="h-get">
     <h2 id="h-get"><span class="n">4</span> Download</h2>
     <div class="opts">
       <label><input type="checkbox" id="opt-color" checked> Show filled details in blue</label>
@@ -99,7 +99,7 @@
 <footer class="wrap foot">
   <p>Templates are used as supplied; the site only fills bullet points. PDF reading uses a bundled copy of <a href="https://github.com/unjs/unpdf">unpdf</a> and PDF.js, running in your browser.</p>
 </footer>
-<script type="module" src="app.js"></script>
+<script type="module" src="app.js?v=5"></script>
 <script src="../nav.js?v=4"></script>
 </body>
 </html>
